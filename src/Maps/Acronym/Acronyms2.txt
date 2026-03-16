@@ -1,0 +1,32 @@
+24
+CPU - Central Processing Unit
+GPU - Graphics Processing Unit
+RAM - Random Access Memory
+ROM - Read Only Memory
+HTML - Hyper Text Markup Language
+CSS - Cascading Style Sheets
+NASA - National Aeronautics and Space Administration
+FBI - Federal Bureau of Investigation
+CIA - Central Intelligence Agency
+DMV - Division of Motor Vehicles
+DFA - Division of Foreign Affairs
+ATM - Automated Teller Machine
+PIN - Personal Identification Number
+GPS - Global Positioning System
+DVD - Digital Versatile Disc
+CD - Compact Disc
+LED - Light Emitting Diode
+NFL - National Football League
+NBA - National Basketball Association
+MLB - Major League Baseball
+MVP - Most Valuable Player
+GPA - Grade Point Average
+SAT - Scholastic Aptitude Test
+FAQ - Frequently Asked Questions
+I went to the Division of Motor Vehicles to renew my license, but the division was so crowded.
+My compact car has a Compact Disc player with Light Emitting Diode lights on the dashboard.
+The Most Valuable Player of the National Football League had a great Grade Point Average in college.
+I checked the Frequently Asked Questions about the Global Positioning System on my central dashboard.
+The Federal Bureau of Investigation works with the Central Intelligence Agency on national security.
+She studied Hyper Text Markup Language and Cascading Style Sheets to build a random website.
+I entered my Personal Identification Number at the Automated Teller Machine before watching a Digital Versatile Disc.

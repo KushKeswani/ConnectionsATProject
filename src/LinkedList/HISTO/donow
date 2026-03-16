@@ -1,0 +1,56 @@
+Assuming there are more than two nodes in a linked list, you want to make a method that will swap the nodes in the first two positions. You can build off of some of our existing templates.
+
+public void addLetter(char let)
+	{
+		if(front == null)
+		{
+			front = new HistoNode(let, 1, null);
+			return;
+		}
+
+		HistoNode current = front;
+		while(current != null)
+		{
+			if(current.getLetter() == let)
+			{
+				current.setLetterCount(current.getLetterCount() + 1);
+				return;
+			}
+			current = current.getNext();
+		}
+
+		front = new HistoNode(let, 1, front);
+	}
+
+
+
+    public void removeLetter(char let)
+	{
+		if(front == null)
+		{
+			return;
+		}
+
+		if(front.getLetter() == let)
+		{
+			if(front.getLetterCount() > 1)
+			{
+				front.setLetterCount(front.getLetterCount() - 1);
+			}
+			else
+			{
+				front = front.getNext();
+			}
+			return;
+		}
+
+
+   public void swapFirstTwo(LinkedList<Integer> list) {
+    if (list.size() > 2) {
+
+        int first = list.remove(0);
+        int second = list.remove(0); 
+        list.add(0, first);  
+        list.add(0, second);
+    }
+}
