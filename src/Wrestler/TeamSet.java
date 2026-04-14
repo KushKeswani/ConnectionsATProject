@@ -36,7 +36,6 @@ public class TeamSet {
 		return (double) sum / wrestSet.size();
 	}
 
-	/** Wrestlers who weigh less than 120 pounds. */
 	public HashSet<Wrestler> lightweight() {
 		HashSet<Wrestler> light = new HashSet<>();
 		for (Wrestler w : wrestSet) {
@@ -47,12 +46,11 @@ public class TeamSet {
 		return light;
 	}
 
-	/** Exposes the backing set so {@link TeamMap} can move wrestlers between groups. */
 	public HashSet<Wrestler> getWrestSet() {
 		return wrestSet;
 	}
 
-	@Override
+
 	public String toString() {
 		return wrestSet.toString();
 	}
