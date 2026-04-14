@@ -1,37 +1,3 @@
 CONNECTIONS GAME — ALGORITHMS AND EFFICIENCY
 
-This program uses two maps to power the game and keep operations efficient.
-
-(1) categoryToWords (Map<String, Set<String>>)
-    Key: category name (e.g. "PRIMARY COLORS")
-    Value: Set of the 4 words in that category
-    We use a Set so that a guess of four words can be compared without caring about order:
-    we build a Set from the user's four words and check if it equals any category's Set.
-    Lookup by category is O(1). Checking whether a guess matches a category is O(1)
-    set equality (each set has size 4), and we do this for at most 4 categories, so
-    each guess check is O(1) in practice.
-
-(2) wordToCategory (Map<String, String>)
-    Key: word in lowercase (for case-insensitive matching)
-    Value: the category that word belongs to
-    This gives O(1) lookup to see if a word is valid and which category it belongs to.
-    We use it to validate that each guessed word is one of the 16 puzzle words and
-    has not already been removed (we cross-check with the remaining words list).
-
-GUESS VALIDATION ALGORITHM
-    For each guess we: (1) normalize to 4 trimmed, lowercase strings and put them
-    in a Set to reject duplicates; (2) ensure each word is in wordToCategory and
-    still in the remaining words list; (3) iterate over the 4 categories and
-    compare the guess Set to each category's Set. If we find an exact match, we
-    record the category as found, remove those 4 words from the display list, and
-    return the category name; otherwise we add a strike and return null. Overall
-    this is O(1) per guess because the number of categories and words per category
-    is fixed.
-
-EFFICIENCY SUMMARY
-    HashMap and HashSet give average O(1) for get/put/contains and set equality
-    for fixed-size sets. Shuffling the 16 words is O(16). Removing 4 words from
-    the remaining list is O(n) where n is the number of remaining words (at most
-    16), so the whole game runs in constant time per operation relative to input
-    size. The design is efficient for the problem scale and keeps the code simple
-    and maintainable.
+This Connections program uses two maps to keep the game efficient: categoryToWords (Map<String, Set<String>>) maps each category name to the set of four words in that group so a player’s guess can be compared as an unordered set against each category’s set, with O(1) category lookup and O(1) set equality checks for four fixed-size sets across at most four categories per guess; wordToCategory (Map<String, String>) maps each lowercase word to its category for O(1) validation that every guessed word is a real puzzle word and still on the board by cross-checking the remaining-words list. For each guess the code loops over the four strings (trim, lowercase, add to a set to catch duplicates), verifies each word via wordToCategory and the remaining list, then compares that set to each unsolved category’s set—on a match it records the category, removes those words from the display list, and otherwise counts a strike including “one away” when three words share a category. HashMap and HashSet yield average O(1) for lookups and small-set operations; shuffling is O(16) and removing solved words is O(n) with n ≤ 16, so overall each operation is effectively constant time for this puzzle size and the design stays simple to maintain.

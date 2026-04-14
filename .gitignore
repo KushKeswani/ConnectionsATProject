@@ -5,5 +5,7 @@ out/
 
 # IDE / OS
 .DS_Store
-.vscode/
 *.iml
+
+# Backup (full version for after progress check)
+_backup_full_version/
